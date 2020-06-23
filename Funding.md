@@ -1,0 +1,1 @@
+Phase 2 and especially 3 here: https://calebporzio.com/i-just-hit-dollar-100000yr-on-github-sponsors-heres-how-i-did-it
