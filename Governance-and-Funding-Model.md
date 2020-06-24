@@ -1,3 +1,9 @@
+## Axioms
+
+1. ballot privacy to the voters, else the soundness of any funding decision might be ill-affected via coercion.
+
+## Model Diagrams
+
 ![Value flow](https://torus-online.github.io/value-transmuting-factory.png)
 ![Governance](https://torus-online.github.io/non-profit-governance.png)
 ![Voting](https://torus-online.github.io/voting-tokens.png)
