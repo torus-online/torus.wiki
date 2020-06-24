@@ -1,6 +1,12 @@
-## Axioms
+## Necessary Mechanisms
+(unordered)
 
-1. ballot privacy to the voters, else the soundness of any funding decision might be ill-affected via coercion.
+- ballot privacy to the voters, else the soundness of any funding decision might be ill-affected via coercion.
+- transfer of power
+- proposal voting periods
+- hierarchal decision-making authority
+- organizational roles to enable authority
+- a virtuous loop where both the maintainers and the consumers benefit and flourish
 
 ## Model Diagrams
 
