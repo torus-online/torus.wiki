@@ -24,6 +24,8 @@ https://eprint.iacr.org/2018/435.pdf
 
 ## Case Studies
 
+These studies are meant to showcase how the treasury system may lead to successful outcomes for both contributors and users. They rely on certain assumptions and do not yet describe exact mechanisms of action.
+
 ### Board Member Election
 
 1. A successful OSS org that is pleasing both its contributors and its users puts up their yearly vote to re-elect the current board members
