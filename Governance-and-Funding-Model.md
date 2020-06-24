@@ -7,6 +7,7 @@
 - hierarchal decision-making authority
 - organizational roles to enable authority
 - a virtuous loop where both the maintainers and the consumers benefit and flourish
+- payment to contributors in the form of currency, so that they may pay for their life expenses and continue to focus on contributing
 
 ## Model Diagrams
 
