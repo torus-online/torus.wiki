@@ -11,15 +11,15 @@ https://eprint.iacr.org/2018/435.pdf
 
 ### Board Member Election
 
-1. A successful OS org that is pleasing both its contributors and its users puts up their yearly vote to re-elect the current board members
+1. A successful OSS org that is pleasing both its contributors and its users puts up their yearly vote to re-elect the current board members
 1. The motion is called.
 1. Both the users and the contributors place their votes using their tokens.
-1. As the org is making those groups happy, they have voted, in the majority, to re-elect the incumbants,
+1. As the org is making those groups happy, they have voted, in the majority, to re-elect the incumbents,
 1. The motion passes, and the organization continues to produce software that is satisfying to the users and compensating its contributors appropriately
 
 ### Hostile Manager
 
-1. An organization is dealing with many cases of harassment within its contributor community, so the board puts forth a motion to ammend their code-of-conduct to include rules about hostile and harassing behavior
+1. An organization is dealing with many cases of harassment within its contributor community, so the board puts forth a motion to amend their code-of-conduct to include rules about hostile and harassing behavior
 1. The vote passes 4 - 1 among the board members, who generally see it as a positive step towards productivity. The "nay" vote was cast by the board member who has been the source of most of the complaints. He sees nothing wrong with his own behavior and sees the amendment as being overly restrictive.
 1. Hostile Manager continues hostile behavior.
 1. The contributors put forth a special motion to remove Hostile Manager from the board, because he is in direct violation of the code of conduct which has been officially passed.
@@ -46,7 +46,7 @@ https://eprint.iacr.org/2018/435.pdf
 1. A band of enthusiastic users gets together and put forward a vote that GIMP UI be overhauled to be more user-friendly.
 1. The vote passes at 200-18.
 1. The board, the chairman, or the PM rejects the proposal based on the grounds that the UI is good enough already, and other priorities are important.
-1. The userbase is adamant that the UI needs to be rethought.
+1. The user base is adamant that the UI needs to be rethought.
 1. The org puts up their yearly vote to re-elect the current board members.
 1. 3 out of 4 board members are voted out on their refusal to serve the needs of the users. 3 new board members are elected based on their commitment to listening to the users' frustrations about the UI and immediately beginning an initiative to redesign it.
 1. Org goes on to make GIMP a better GIMP.
