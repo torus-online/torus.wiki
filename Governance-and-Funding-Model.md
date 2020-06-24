@@ -1,7 +1,7 @@
 ## Necessary Mechanisms
 (unordered)
 
-- ballot privacy to the voters, else the soundness of any funding decision might be ill-affected via coercion.
+- ballot privacy to the voters, else the soundness of any funding decision might be ill-affected via coercion. (Unsure if this is necessary for board members. In fact, it may be important for board votes to be transparent as to give the non-board voters information they need to choose board members)
 - transfer of power
 - proposal voting periods
 - hierarchal decision-making authority
