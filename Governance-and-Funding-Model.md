@@ -56,3 +56,4 @@ https://eprint.iacr.org/2018/435.pdf
 1. How do contributors and users both vote? Do they use the same voting mechanisms? The same token?
 1. In the study cases above, there were several situations where project leaders (experts) needed to reject proposals, because they were not inline with the project's mission or goals. How can this be facilitated through a governance mechanism?
     1. One possible solution is to have organizational roles that are authorized to overturn a certain class of proposals, even if they pass by popular vote.
+1. In the paper "A Treasury System for Cryptocurrencies: Enabling Better Collaborative Intelligence", the described voting mechanism supposes the stake is kept when voting, and that it can, therefore, be delegated. Is that a good fit for our case, or does it make sense that votes spend stake, and therefore should be continually earned?
