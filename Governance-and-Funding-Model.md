@@ -4,6 +4,7 @@
 
 ## Studies and Evidence
 > During each treasury period, project proposals are submitted, discussed, and voted for; top-ranked projects are funded from the treasury
+
 https://eprint.iacr.org/2018/435.pdf
 
 ## Case Studies
