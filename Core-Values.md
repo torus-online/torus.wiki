@@ -1,4 +1,4 @@
-These are the guiding principles which guise our mission and decisions:
+These are the principles which guide our mission and decisions:
 
 1. Users matter
 1. Let the Ego go
