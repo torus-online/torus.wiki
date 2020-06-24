@@ -2,6 +2,8 @@
 ![Governance](https://torus-online.github.io/non-profit-governance.png)
 ![Voting](https://torus-online.github.io/voting-tokens.png)
 
+Here, voting with tokens, "community-inclusive decentralized decision-making enables a better collaborative intelligence" -- as is described in the treasury paper. 
+
 ## Studies and Evidence
 > During each treasury period, project proposals are submitted, discussed, and voted for; top-ranked projects are funded from the treasury
 
