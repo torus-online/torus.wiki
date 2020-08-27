@@ -1,4 +1,4 @@
-* Self-appointing council or board / [[Governing Board|Governing-Board]] / Steering Council / steering committee / committer council / technical operating committee / architecture council / board of directors - Python, FreeBSD, Debian
+* Self-appointing council or board / [[Governing Board|Governing-Board]] / Steering Council / steering committee / committer council / technical operating committee / architecture council / board of directors / Light Governance - Python, FreeBSD, Debian, Redis
   * https://www.python.org/dev/peps/pep-0013/
   * https://sanicframework.org/2020-release-managers-and-a-new-oraganizational-structure
   * A body (group) carries out discussions on open mailing lists and all decisions are made collectively
@@ -6,7 +6,6 @@
   * Much variation in governing structures, rules of organization, degree of concensus required, etc.
   * Releases are less frequent, but well-debugged
   * https://www.coursera.org/lecture/open-source-software-development-methods/open-source-governance-models-TEhwM
-* Light Governance - Redis
 * Benevolent Dictator For Life (BDFL) / founder-leader
 * Meritocracy/"Do-ocracy" - Apache
   * https://www.apache.org/foundation/how-it-works.html#meritocracy
