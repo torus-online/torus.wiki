@@ -9,8 +9,7 @@
 * [[Benevolent Dictator|Benevolent-Dictator]] / founder-leader
 * [[Meritocracy]]
 * [[Liberal Contribution|Liberal-Contribution]] - Rust
-* Electoral
-  * https://www.redhat.com/en/blog/understanding-open-source-governance-models
+* [[Electoral]]
 * [[Single-Vendor]]/corporate-backed/walled-garden/company-led
 * Foundation-backed
   * https://www.redhat.com/en/blog/understanding-open-source-governance-models
