@@ -6,7 +6,7 @@
 - FreeBSD
 - Debian
 - Redis ("Light Governance") - https://redis.io/topics/governance
-- Node.js ("Technical Steering Council") = https://github.com/nodejs/TSC
+- Node.js ("Technical Steering Council") - https://github.com/nodejs/TSC
 
 ## Also known as
 - Self-appointing council or board
