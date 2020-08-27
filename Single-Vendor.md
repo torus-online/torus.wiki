@@ -1,4 +1,4 @@
-"Governing Board" is a method of centralized management and organizational governance, in which software design, development, and releases are controlled by one entity. External contributions may or may not be solicited. Plans and release dates may not be described openly. Internal discussions/controversies may not be aired. Upon release, software is in the open.
+"Single-vendor" is a method of centralized management and organizational governance, in which software design, development, and releases are controlled by one entity. External contributions may or may not be solicited. Plans and release dates may not be described openly. Internal discussions/controversies may not be aired. Upon release, software is in the open.
 
 ## Examples of organizations who use this model
 - Google Android
