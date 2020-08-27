@@ -1,0 +1,7 @@
+"Governing Board" is a method of semi-centralized management and organizational governance, in which authority and decision-making belongs to a body (group), which carries out discussions on open mailing lists and all decisions are made collectively. Decisions about who can contribute, and how patches and new software are accepted, are made by governing body.
+
+## Examples of organizations who use this model
+Python ("Steering Council") - https://www.python.org/dev/peps/pep-0013/
+Sanic Framework ("Steering Council") - https://sanicframework.org/2020-release-managers-and-a-new-oraganizational-structure
+FreeBSD
+Debian
