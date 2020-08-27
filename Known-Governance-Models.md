@@ -27,3 +27,5 @@ Light G* overnance - Redis
 * Organic Organization (O2)
   * https://github.com/targetteal/organic-organization/blob/master/SUMMARY.md
   * https://targetteal.com/en/organic-organization/
+* Holacracy
+  * https://www.holacracy.org/
