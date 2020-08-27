@@ -1,1 +1,1 @@
-Welcome to the torus wiki!
+Check out our list of [[known governance models|Known-Governance-Models]].
