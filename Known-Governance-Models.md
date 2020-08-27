@@ -1,4 +1,4 @@
-* Self-appointing council or board / [[Governing Board|Governing-Board]] / Steering Council / steering committee / committer council / technical operating committee / architecture council / board of directors / Light Governance - Python, FreeBSD, Debian, Redis
+* Self-appointing council or board / [[Governing Board|Governing-Board]] / Steering Council / steering committee / committer council / technical operating committee / architecture council / board of directors / Light Governance
 * [[Benevolent Dictator|Benevolent-Dictator]] / founder-leader
 * [[Meritocracy]]
 * [[Liberal Contribution|Liberal-Contribution]]
