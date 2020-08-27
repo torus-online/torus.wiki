@@ -1,4 +1,4 @@
-* Self-appointing council or board / Steering Council / steering committee / committer council / technical operating committee / architecture council / board of directors / Governing board - Python, FreeBSD, Debian
+* Self-appointing council or board / [[Governing Board|Governing-Board]] / Steering Council / steering committee / committer council / technical operating committee / architecture council / board of directors - Python, FreeBSD, Debian
   * https://www.python.org/dev/peps/pep-0013/
   * https://sanicframework.org/2020-release-managers-and-a-new-oraganizational-structure
   * A body (group) carries out discussions on open mailing lists and all decisions are made collectively
