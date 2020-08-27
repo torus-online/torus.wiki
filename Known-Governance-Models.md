@@ -27,3 +27,6 @@
   * https://targetteal.com/en/organic-organization/
 * Holacracy
   * https://www.holacracy.org/
+
+## Resources
+- https://opensource.guide/leadership-and-governance/
