@@ -4,8 +4,7 @@
 * [[Liberal Contribution|Liberal-Contribution]]
 * [[Electoral]]
 * [[Single-Vendor]]/corporate-backed/walled-garden/company-led
-* Foundation-backed
-  * https://www.redhat.com/en/blog/understanding-open-source-governance-models
+* [[Foundation-backed]]
 * Organic Organization (O2)
   * https://github.com/targetteal/organic-organization/blob/master/SUMMARY.md
   * https://targetteal.com/en/organic-organization/
