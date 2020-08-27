@@ -5,12 +5,9 @@
 * [[Electoral]]
 * [[Single-Vendor]]/corporate-backed/walled-garden/company-led
 * [[Foundation-backed]]
-* Organic Organization (O2)
-  * https://github.com/targetteal/organic-organization/blob/master/SUMMARY.md
-  * https://targetteal.com/en/organic-organization/
-* Holacracy
-  * https://www.holacracy.org/
+* [[Self-Organizing]] / Organic Organization (O2) / Holacracy
 
 ## Resources
 - https://opensource.guide/leadership-and-governance/
+- https://www.redhat.com/en/resources/guide-to-open-source-project-governance-models-overview
 - https://www.slideshare.net/NadiaEghbal/emerging-models-for-open-source-contributions
