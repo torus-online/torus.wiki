@@ -7,8 +7,7 @@
   * Releases are less frequent, but well-debugged
   * https://www.coursera.org/lecture/open-source-software-development-methods/open-source-governance-models-TEhwM
 * [[Benevolent Dictator|Benevolent-Dictator]] / founder-leader
-* Meritocracy/"Do-ocracy" - Apache
-  * https://www.apache.org/foundation/how-it-works.html#meritocracy
+* [[Meritocracy]]
 * Liberal Contribution - Node.js, Rust
   * https://medium.com/the-node-js-collection/healthy-open-source-967fa8be7951
 * Electoral
