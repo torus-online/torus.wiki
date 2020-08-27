@@ -6,7 +6,7 @@
   * Much variation in governing structures, rules of organization, degree of concensus required, etc.
   * Releases are less frequent, but well-debugged
   * https://www.coursera.org/lecture/open-source-software-development-methods/open-source-governance-models-TEhwM
-* Benevolent Dictator For Life (BDFL) / founder-leader
+* [[Benevolent Dictator|Benevolent-Dictator]] / founder-leader
 * Meritocracy/"Do-ocracy" - Apache
   * https://www.apache.org/foundation/how-it-works.html#meritocracy
 * Liberal Contribution - Node.js, Rust
