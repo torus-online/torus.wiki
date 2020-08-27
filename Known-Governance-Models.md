@@ -8,7 +8,7 @@
   * https://www.coursera.org/lecture/open-source-software-development-methods/open-source-governance-models-TEhwM
 * [[Benevolent Dictator|Benevolent-Dictator]] / founder-leader
 * [[Meritocracy]]
-* [[Liberal Contribution|Liberal-Contribution]] - Rust
+* [[Liberal Contribution|Liberal-Contribution]]
 * [[Electoral]]
 * [[Single-Vendor]]/corporate-backed/walled-garden/company-led
 * Foundation-backed
