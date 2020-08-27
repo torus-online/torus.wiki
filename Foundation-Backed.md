@@ -3,3 +3,6 @@
 ## Examples of organizations who use this model
 - VLC - https://en.wikipedia.org/wiki/VideoLAN
 - Eclipse - https://en.wikipedia.org/wiki/Eclipse_Foundation
+
+## References
+- https://www.redhat.com/en/blog/understanding-open-source-governance-models
