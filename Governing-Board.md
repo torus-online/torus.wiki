@@ -5,3 +5,4 @@
 - Sanic Framework ("Steering Council") - https://sanicframework.org/2020-release-managers-and-a-new-oraganizational-structure
 - FreeBSD
 - Debian
+- Redis ("Light Governance") - https://redis.io/topics/governance
