@@ -11,14 +11,7 @@
 * [[Liberal Contribution|Liberal-Contribution]] - Rust
 * Electoral
   * https://www.redhat.com/en/blog/understanding-open-source-governance-models
-* Corporate-backed/single-vendor/walled-garden/company-led - Google Android, Red Hat Enterprise Linux
-  * https://www.redhat.com/en/blog/understanding-open-source-governance-models
-  * software design, development, and releases are controlled by one entity
-  * External contributions may or may not be solicited
-  * Plans and release dates may not be described openly
-  * Internal discussions/controversies may not be aired
-  * Upon release, software is in the open
-  * https://www.coursera.org/lecture/open-source-software-development-methods/open-source-governance-models-TEhwM
+* [[Single-Vendor]]/corporate-backed/walled-garden/company-led
 * Foundation-backed
   * https://www.redhat.com/en/blog/understanding-open-source-governance-models
 * Organic Organization (O2)
