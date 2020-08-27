@@ -6,3 +6,16 @@
 - FreeBSD
 - Debian
 - Redis ("Light Governance") - https://redis.io/topics/governance
+
+## Also known as
+- Self-appointing council or board
+- Steering Council
+- steering committee
+- committer council
+- technical operating committee
+- architecture council
+- board of directors
+- Light Governance
+
+## References
+- https://www.coursera.org/lecture/open-source-software-development-methods/open-source-governance-models-TEhwM
