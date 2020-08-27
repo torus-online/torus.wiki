@@ -8,8 +8,7 @@
   * https://www.coursera.org/lecture/open-source-software-development-methods/open-source-governance-models-TEhwM
 * [[Benevolent Dictator|Benevolent-Dictator]] / founder-leader
 * [[Meritocracy]]
-* Liberal Contribution - Node.js, Rust
-  * https://medium.com/the-node-js-collection/healthy-open-source-967fa8be7951
+* [[Liberal Contribution|Liberal-Contribution]] - Rust
 * Electoral
   * https://www.redhat.com/en/blog/understanding-open-source-governance-models
 * Corporate-backed/single-vendor/walled-garden/company-led - Google Android, Red Hat Enterprise Linux
