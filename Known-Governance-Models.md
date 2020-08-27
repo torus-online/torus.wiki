@@ -30,3 +30,4 @@
 
 ## Resources
 - https://opensource.guide/leadership-and-governance/
+- https://www.slideshare.net/NadiaEghbal/emerging-models-for-open-source-contributions
