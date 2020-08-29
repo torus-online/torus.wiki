@@ -8,4 +8,7 @@
 ## Also known as
 - founder-leader
 
+## Value Distribution
+Benevolent Dictator does not address distribution of value.
+
 ## References

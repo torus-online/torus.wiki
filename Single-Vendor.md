@@ -9,6 +9,9 @@
 - walled-garden
 - company-led
 
+## Value Distribution
+Single-vendor typically uses a standard corporate model for compensating employees with currency based on performance assesments made by managers.
+
 ## References
 - https://www.redhat.com/en/blog/understanding-open-source-governance-models
 - https://www.coursera.org/lecture/open-source-software-development-methods/open-source-governance-models-TEhwM
