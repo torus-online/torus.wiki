@@ -9,6 +9,6 @@
 - founder-leader
 
 ## Value Distribution
-Benevolent Dictator does not address distribution of value.
+Value distribution under Benevolent Dictator is usually absent. If it does exist, the form of value and the method of distribution is entirely up to the dictator.
 
 ## References
