@@ -22,10 +22,26 @@
 - Light Governance
 
 ## Consensus
-???
+There is a board or council with broad authority, which they seek to exercise as rarely as possible. There may also be a "core team" of trusted community members who carry authority and responsibility.
+
+The purpose of the board is generally to look after the well-being of the project, seek consensus between the community and the core team, and to act as a "court of final appeal" for decisions where all other methods have failed.
+
+The board has broad authority to make decisions about the project. For example, they can:
+
+- Accept or reject enhancement proposals
+- Enforce or update the project's code of conduct
+- Delegate parts of their authority to other subcommittees or processes
+
+To use its powers, the council votes. Every council member must either vote or explicitly abstain. Members with conflicts of interest on a particular vote must abstain. Passing requires a strict majority of non-abstaining council members.
+
+Whenever possible, the council's deliberations and votes shall be held in public.
+
+The core team, on the other hand, is much more involved in the day-to-day operations of running the project such as triaging tickets, writing patches, reviewing patches, participating in design decisions, and more.
+
+In some variations of this governance model, the board and the core team are one entity with shared responsibilities.
 
 ## Value Distribution
-???
+In many cases, Governing Board organizations are also [[Foundation-Backed]], and the board and the core team may be compensated with currency by the foundation.
 
 ## References
 - https://www.coursera.org/lecture/open-source-software-development-methods/open-source-governance-models-TEhwM
