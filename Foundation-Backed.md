@@ -5,10 +5,13 @@
 - Eclipse - https://en.wikipedia.org/wiki/Eclipse_Foundation
 
 ## Consensus
-???
+Foundation-backed will have a non-profit corporation with a board of directors including key project leaders.
 
 ## Value Distribution
 ???
+
+## Torus Alignment
+While Foundation-Backed does have a legal entity behind it like [[Single-Vendor]], it blends governance and value distribution with the community beyond the legal entity, and so there is opportunity to add governance structure.
 
 ## References
 - https://www.redhat.com/en/blog/understanding-open-source-governance-models
