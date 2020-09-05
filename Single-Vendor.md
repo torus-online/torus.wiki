@@ -9,6 +9,9 @@
 - walled-garden
 - company-led
 
+## Consensus
+Signle-vendor uses corporate structures to seek consesus.
+
 ## Value Distribution
 Single-vendor typically uses a standard corporate model for compensating employees with currency based on performance assesments made by managers.
 

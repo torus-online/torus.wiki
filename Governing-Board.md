@@ -21,5 +21,11 @@
 - board of directors
 - Light Governance
 
+## Consensus
+???
+
+## Value Distribution
+???
+
 ## References
 - https://www.coursera.org/lecture/open-source-software-development-methods/open-source-governance-models-TEhwM

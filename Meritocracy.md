@@ -6,5 +6,11 @@
 ## Also known as
 - "Do-ocracy"
 
+## Consensus
+???
+
+## Value Distribution
+???
+
 ## Resources
 - http://oss-watch.ac.uk/resources/meritocraticgovernancemodel

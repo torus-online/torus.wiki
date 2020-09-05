@@ -3,6 +3,12 @@ The "Electoral" model is a method of semi-decentralized management and organizat
 ## Examples of organizations who use this model
 ???
 
+## Consensus
+???
+
+## Value Distribution
+???
+
 ## References
 - https://www.redhat.com/en/blog/understanding-open-source-governance-models
 - https://www.redhat.com/en/blog/how-should-i-run-my-community-elections

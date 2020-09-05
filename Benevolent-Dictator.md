@@ -8,6 +8,9 @@
 ## Also known as
 - founder-leader
 
+## Consensus
+Under the Benevolent Dictator model, all authority rests with the project leader who arbitrates disagreements and provides leadership.
+
 ## Value Distribution
 Value distribution under Benevolent Dictator is usually absent. If it does exist, the form of value and the method of distribution is entirely up to the dictator.
 

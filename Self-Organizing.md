@@ -9,5 +9,11 @@ There are many different flavors of self-organizing governance models, including
 
 O2 has provided a table to compare and contrast the different flavors under the heading "Comparing Sociocracy 3.0, Holacracy, and Organic Organization" here: https://targetteal.com/en/organic-organization/
 
+## Consensus
+???
+
+## Value Distribution
+???
+
 ## Examples of organizations who use this model
 There are many commercial examples, but it's unclear whether this model is being used in open source to date.

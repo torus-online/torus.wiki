@@ -4,5 +4,11 @@
 - VideoLan (VLC) - http://www.videolan.org/videolan/
 - Eclipse - https://en.wikipedia.org/wiki/Eclipse_Foundation
 
+## Consensus
+???
+
+## Value Distribution
+???
+
 ## References
 - https://www.redhat.com/en/blog/understanding-open-source-governance-models
