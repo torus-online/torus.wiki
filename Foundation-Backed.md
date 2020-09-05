@@ -8,7 +8,7 @@
 Foundation-backed will have a non-profit corporation with a board of directors including key project leaders.
 
 ## Value Distribution
-???
+Foundation-backed organizations usually compensate board members or important "core" developers with currency to allow them to contribute to the project in a full-time capacity.
 
 ## Torus Alignment
 While Foundation-Backed does have a legal entity behind it like [[Single-Vendor]], it blends governance and value distribution with the community beyond the legal entity, and so there is opportunity to add governance structure.
